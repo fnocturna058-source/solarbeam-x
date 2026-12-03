@@ -1,0 +1,19 @@
+=========================================================
+  SOLARBEAM FX - COMPILACIÓN AUTOMÁTICA EN GITHUB (JAR)
+=========================================================
+Este ZIP incluye el archivo '.github/workflows/build.yml' listo
+para que GitHub compile el mod en la nube y te entregue el .jar.
+
+PASOS (2 MINUTOS, SIN INSTALAR NADA EN TU PC):
+1. Descomprime este ZIP en una carpeta de tu PC.
+2. Entra a https://github.com e inicia sesión (o crea una cuenta gratis).
+3. Haz clic en el botón '+' arriba a la derecha -> 'New repository'.
+   - Ponle cualquier nombre (ej. solarbeam-fx), déjalo Public y pulsa 'Create repository'.
+4. En la pantalla siguiente, haz clic en el enlace 'uploading an existing file'.
+5. Arrastra TODOS los archivos y carpetas descomprimidos (incluyendo la carpeta
+   '.github', 'src', 'build.gradle', 'gradle.properties', 'settings.gradle', 'LICENSE')
+   y pulsa 'Commit changes'.
+6. Ve a la pestaña 'Actions' de tu repositorio: verás ejecutándose 'Build Fabric Mod JAR'.
+7. Espera ~1-2 minutos hasta que salga el check verde (✔), entra en esa ejecución,
+   baja hasta la sección 'Artifacts' y descarga 'solarbeam-fx-cobblemon-1.0.0-jar'.
+8. Descomprime ese archivo descargado y mete el .jar dentro de tu carpeta 'mods'.

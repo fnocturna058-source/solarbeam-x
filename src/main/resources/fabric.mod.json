@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "solarbeam_fx",
+  "version": "${version}",
+  "name": "SolarBeam FX for Cobblemon",
+  "description": "Renderiza un haz de luz 3D volumetrico verde-dorado y efectos de carga cuando se usa Rayo Solar en Cobblemon.",
+  "authors": [
+    "Johander"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/solarbeam_fx/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.johander.solarbeamfx.SolarBeamClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

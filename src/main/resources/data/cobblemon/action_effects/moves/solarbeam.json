@@ -1,0 +1,46 @@
+{
+  "timeline": [
+    {
+      "type": "animation",
+      "entityCondition": "q.entity.is_user",
+      "animation": [
+        "special",
+        "beam",
+        "attack"
+      ]
+    },
+    {
+      "type": "particle",
+      "entityCondition": "q.entity.is_user",
+      "effect": "cobblemon:solarbeam_charge",
+      "locator": "special_attack"
+    },
+    {
+      "type": "pause",
+      "pause": 0.65
+    },
+    {
+      "type": "particle",
+      "entityCondition": "q.entity.is_user",
+      "effect": "cobblemon:solarbeam_beam",
+      "locator": "special_attack",
+      "targetLocators": [
+        "target"
+      ]
+    },
+    {
+      "type": "pause",
+      "pause": 0.2
+    },
+    {
+      "type": "particle",
+      "entityCondition": "q.entity.is_target",
+      "effect": "cobblemon:solarbeam_impact",
+      "locator": "target"
+    },
+    {
+      "type": "pause",
+      "pause": 0.35
+    }
+  ]
+}
