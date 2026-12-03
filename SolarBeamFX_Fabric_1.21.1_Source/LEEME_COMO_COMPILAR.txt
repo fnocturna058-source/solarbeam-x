@@ -1,0 +1,20 @@
+=========================================================
+  SOLARBEAM FX - MOD DE FABRIC PARA COBBLEMON (1.21.1)
+=========================================================
+Qué hace este mod:
+- Escucha cuando se usa 'Rayo Solar' ('Solar Beam') en combate.
+- Dibuja en 3D real (WorldRenderEvents) una esfera de carga solar sobre
+  tu Pokémon atacante y dispara un haz de luz volumétrico verde-dorado
+  con núcleo blanco hasta el Pokémon rival, más destello de impacto.
+- Funciona en cliente (no necesitas instalarlo en el servidor) y no
+  depende de datapacks ni prioridades de resource packs.
+
+Cómo compilarlo en 1 paso:
+1. Asegúrate de tener instalado Java JDK 21.
+2. Descomprime esta carpeta en tu PC.
+3. Abre una terminal (CMD o PowerShell) dentro de la carpeta y ejecuta:
+      gradle build
+   (o haz doble clic en 'Compilar_Mod.bat' si tienes Gradle en tu PATH).
+4. Toma el archivo generado en:
+      build/libs/solarbeam-fx-cobblemon-1.0.0.jar
+5. Pégalo dentro de la carpeta 'mods' de tu instancia de Cobbleverse 1.7.3.
